@@ -32,9 +32,10 @@ public static class Program
         hook.Pressed += () => app.Dispatcher.BeginInvoke(ClipPanel.Toggle);
 
         // the tray: the one place to open the data folder, the theme, or quit
+        using var appIcon = Environment.ProcessPath is { } exe ? System.Drawing.Icon.ExtractAssociatedIcon(exe) : null;
         using var tray = new System.Windows.Forms.NotifyIcon
         {
-            Icon = System.Drawing.SystemIcons.Application,
+            Icon = appIcon ?? System.Drawing.SystemIcons.Application,
             Text = "WinV: Win+V opens your clipboard",
             Visible = true,
             ContextMenuStrip = new System.Windows.Forms.ContextMenuStrip(),
