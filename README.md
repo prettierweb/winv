@@ -2,6 +2,13 @@
 
 <p align="center">A better Win+V for Windows 11.<br>Everything you copy, kept, searchable, and one key away from being pasted again.</p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Windows%2011-x64-0078D4?style=flat-square" alt="Windows 11 x64">
+  <img src="https://img.shields.io/badge/.NET-10-512BD4?style=flat-square" alt=".NET 10">
+  <img src="https://img.shields.io/badge/dependencies-0-2ea44f?style=flat-square" alt="Zero dependencies">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-FSL--1.1--MIT-blue?style=flat-square" alt="FSL-1.1-MIT License"></a>
+</p>
+
 <p align="center"><img src="docs/panel.png" alt="The WinV panel over a wallpaper: pinned clips and today's clips on the left, the picked clip large on the right"></p>
 
 ## What it does
@@ -85,7 +92,13 @@ Your clips live in `%APPDATA%\WinV`. Delete that folder to start over.
 
 ## How it works
 
-One small WPF process. A keyboard hook takes Win+V, a hidden window listens for clipboard changes, and the history is a JSON file plus a folder of PNGs. About 1,500 lines, no packages.
+One small WPF process. A keyboard hook takes Win+V, a hidden window listens for clipboard changes, and the history is a JSON file plus a folder of PNGs. About 1,500 lines across 7 files, zero packages.
+
+## Fork it, mod it
+
+WinV is intentionally small enough to read in one sitting or hand straight to your favorite coding agent. See [AGENTS.md](AGENTS.md) for the file map, build commands, and `--render` / `--peek` visual test levers.
+
+Fork it and bend it into your own clipboard — and if it replaces your Win+V, consider leaving a star.
 
 ## License
 

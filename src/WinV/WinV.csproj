@@ -11,6 +11,10 @@
     <PlatformTarget>x64</PlatformTarget>
     <RootNamespace>WinV</RootNamespace>
     <AssemblyName>WinV</AssemblyName>
+    <Version>0.1.0</Version>
+    <Product>WinV</Product>
+    <Description>A better Win+V for Windows 11</Description>
+    <Company>prettierweb</Company>
     <NoWarn>WFO0003;WPF0001</NoWarn>
     <StartupObject>WinV.Program</StartupObject>
   </PropertyGroup>
